@@ -88,6 +88,24 @@ export const rawProjects = [
     tech: ["Django", "React", "Python", "Bootstrap", "REST"]
   },
 
+  {
+    id: 6,
+    title: "Ai Data Preprocessing & Visualization Tool",
+    category: "ai",
+    categoryLabel: "AI & ML Model",
+    featured: true,
+    description:"A comprehensive AI data preprocessing and visualization tool designed to streamline the preparation of datasets for machine learning models. It offers a user-friendly interface for cleaning, transforming, and visualizing data, ensuring optimal model performance.",
+    highlights: [
+      "Data cleaning and transformation functionalities",
+      "Interactive visualizations for data exploration",
+      "Export preprocessed datasets for machine learning models"
+    ],
+    
+    image: "AIDataPreprocessing.png",
+    github: "https://github.com/simonwsesuraj/AI_Data_Preprocessing",
+    live: "https://aidatapreprocessing-gyjucdxqfftapawfwnswqr.streamlit.app/",
+    tech: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Streamlit"]
+  },
   
 
 ];
